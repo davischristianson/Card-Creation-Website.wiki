@@ -1,1 +1,4 @@
-# Here is a summary of the project on a weekly basis
+# Timesheet
+
+## Week 1
+- Davis Christianson
