@@ -11,4 +11,4 @@
   - Sunday, April 21st 2024
   - 10:20pm - 11:20pm
   - Monday, April 22nd 2024
-  - 9:36am - 
+  - 9:36am - 12:15pm
