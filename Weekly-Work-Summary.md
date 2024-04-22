@@ -9,4 +9,4 @@
 ## Week 2
 - Davis Christianson
   - Sunday, April 21st 2024
-  - 10:20pm -
+  - 10:20pm - 11:20pm
