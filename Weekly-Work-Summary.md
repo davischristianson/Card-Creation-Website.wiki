@@ -27,7 +27,7 @@
 ## Week 4 (April 22nd - 28th)
 - Davis Christianson
   - Sunday, April 28th 2024
-    - 6:50pm - 7:30pm
+    - 6:50pm - 
 
 ## Week 5 (April 29th - May 5th)
 - Davis Christianson
