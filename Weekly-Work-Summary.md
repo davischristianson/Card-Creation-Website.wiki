@@ -24,11 +24,11 @@
     - 5:45pm - 
   - Work was about going over how to create pages and have them function like a Create, Read, Update and Delete pages specifically for both my Account and Card class. Took a bit of researching and planning using a mix of referencing old projects and use of Bing copilot ai to specifically search on how to add those pages to my project. Sunday, April 21st was spent mostly researching and experimenting, couldn't quite get pages to work. Monday, April 22nd was about working on finishing some issues and merging pull requests, lots of time wasted on gitignore changes/issues. Sunday, April 28th was finishing some issues I had started and planned to finish that day for my weekly submit but didn't get to till April 28th.
 
-## Week 4
+## Week 4 (April 22nd - 28th)
 - Davis Christianson
   - 
 
-## Week 5
+## Week 5 (April 29th - May 5th)
 - Davis Christianson
   - 
 
