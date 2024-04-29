@@ -1,14 +1,53 @@
 # Timesheet
 
-## Week 1
+## Week 1 (Project Setup)
 - Davis Christianson
   - Sunday, April 21st 2024
     - 4:31pm - 8:36pm
-  - Time spent on relearning how to do pull requests, make sure my new classes that I created were in the correct spots. There was a possible solution I found where one could store the image in a property (link is commented in above mentioned property in the card class). Planning also done for the CRUD pages I'll add + database creation to test out making a card. Probably will need help on certain things about that.
+  - Initial project setup meeting the requirements of having a GitHub repository, 10 starting issues, created a Milestone to follow and created a README including all the project members and project description.
 
-## Week 2
+## Week 2 (April 8th - 14th)
 - Davis Christianson
   - Sunday, April 21st 2024
     - 10:20pm - 11:20pm
   - Monday, April 22nd 2024
     - 9:36am - 12:15pm
+  - Time spent on relearning how to do pull requests, make sure my new classes that I created were in the correct spots. There was a possible solution I found where one could store the image in a property (link is commented in above mentioned property in the card class). Planning also done for the CRUD pages I'll add + database creation to test out making a card. Probably will need help on certain things about that. Also running into some issues with some auto generating files that are continuously changing causing some issues with GitHub pushing and pulling since they always appear with any coding change I do.
+
+## Week 3 (April 15th - 21st)
+- Davis Christianson
+  - Sunday, April 21st 2024
+    - 10:20pm - 11:20pm
+  - Monday, April 22nd 2024
+    - 9:36am - 12:15pm
+  - Sunday, April 28th 2024
+    - 5:45pm - 
+  - Work was about going over how to create pages and have them function like a Create, Read, Update and Delete pages specifically for both my Account and Card class. Took a bit of researching and planning using a mix of referencing old projects and use of Bing copilot ai to specifically search on how to add those pages to my project. Sunday, April 21st was spent mostly researching and experimenting, couldn't quite get pages to work. Monday, April 22nd was about working on finishing some issues and merging pull requests, lots of time wasted on gitignore changes/issues. Sunday, April 28th was finishing some issues I had started and planned to finish that day for my weekly submit but didn't get to till April 28th.
+
+## Week 4
+- Davis Christianson
+  - 
+
+## Week 5
+- Davis Christianson
+  - 
+
+## Week 6
+- Davis Christianson
+  - 
+
+## Week 7
+- Davis Christianson
+  - 
+
+## Week 8
+- Davis Christianson
+  - 
+
+## Week 9
+- Davis Christianson
+  - 
+
+## Week 10
+- Davis Christianson
+  - 
