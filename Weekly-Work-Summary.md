@@ -29,7 +29,7 @@
   - Sunday, April 28th 2024
     - 6:50pm - 7:50pm
   - Thursday May 2nd 2024
-    - 4:19
+    - 4:19pm - 5:18pm
 
 ## Week 5 (April 29th - May 5th)
 - Davis Christianson
