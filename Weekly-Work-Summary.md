@@ -22,14 +22,17 @@
     - 9:36am - 12:15pm
   - Sunday, April 28th 2024
     - 5:45pm - 6:49pm 
-  - Work was about going over how to create pages and have them function like a Create, Read, Update and Delete pages specifically for both my Account and Card class. Took a bit of researching and planning using a mix of referencing old projects and use of Bing copilot ai to specifically search on how to add those pages to my project. Sunday, April 21st was spent mostly researching and experimenting, couldn't quite get pages to work. Monday, April 22nd was about working on finishing some issues and merging pull requests, lots of time wasted on gitignore changes/issues. Sunday, April 28th was finishing some issues I had started and planned to finish that day for my weekly submit but didn't get to till April 28th and delete/fix gitignore related files.
+  - Work was about going over how to create pages and have them function like a Create, Read, Update and Delete pages specifically for both my Account and Card class. Took a bit of researching and planning using a mix of referencing old projects and use of Bing copilot ai to specifically search on how to add those pages to my project. It was spent mostly researching and experimenting, couldn't quite get pages to work. I continued and was about working on finishing some issues and merging pull requests, lots of time wasted on gitignore changes/issues. I was finishing some issues I had started and planned to finish that day for my weekly submit but didn't get to till later and delete/fix gitignore related files.
 
 ## Week 4 (April 22nd - 28th)
 - Davis Christianson
   - Sunday, April 28th 2024
     - 6:50pm - 7:50pm
-  - Thursday May 2nd 2024
+  - Thursday, May 2nd 2024
     - 4:19pm - 5:18pm
+  - Wednesday, May 22nd 2024
+    - 4:
+  - This weeks work was mostly focused on mostly creating views that will be used for CRUD functionality of the website and serve as a template/rough outline of what each and every view will be doing, CRUD functionality wise, for the class itself. This includes the account system and its relative registration, updating and deleting account structure and the card creation system with it's catalog, card creation, card deletion and updating of the accounts card. I believe I will have to do some editing for the websites themselves as perhaps the websites I added are not needed but for now I'll be seeing what needs to be changed/deleted/added as I go. 
 
 ## Week 5 (April 29th - May 5th)
 - Davis Christianson
