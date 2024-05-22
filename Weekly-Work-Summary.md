@@ -31,7 +31,7 @@
   - Thursday, May 2nd 2024
     - 4:19pm - 5:18pm
   - Wednesday, May 22nd 2024
-    - 4:
+    - 4:25pm -
   - This weeks work was mostly focused on mostly creating views that will be used for CRUD functionality of the website and serve as a template/rough outline of what each and every view will be doing, CRUD functionality wise, for the class itself. This includes the account system and its relative registration, updating and deleting account structure and the card creation system with it's catalog, card creation, card deletion and updating of the accounts card. I believe I will have to do some editing for the websites themselves as perhaps the websites I added are not needed but for now I'll be seeing what needs to be changed/deleted/added as I go. 
 
 ## Week 5 (April 29th - May 5th)
