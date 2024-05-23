@@ -44,11 +44,12 @@
 
 ## Week 6 (May 6th - May 12th)
 - Davis Christianson
-  - 
+  - Thursday, May 23rd 2024
+    - 2:00pm - 6: pm
 
 ## Week 7 (May 13th - May 19th)
 - Davis Christianson
-  - 
+  - Thursday, May 23rd 2024
 
 ## Week 8 (May 20th - May 26th)
 - Davis Christianson
