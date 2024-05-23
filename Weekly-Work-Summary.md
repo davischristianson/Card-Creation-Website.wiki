@@ -36,6 +36,8 @@
 
 ## Week 5 (April 29th - May 5th)
 - Davis Christianson
+  - Wednesday, May 22nd 2024
+    - 7:30pm - 
   - 
 
 ## Week 6
