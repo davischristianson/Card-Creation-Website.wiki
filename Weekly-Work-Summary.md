@@ -39,7 +39,8 @@
   - Wednesday, May 22nd 2024
     - 7:30pm - 10:35pm
   - Thursday, May 23rd 2024
-    - 7:00am - 8:
+    - 7:00am - 8:17am
+  - This week was about finishing and applying navigation between all the websites. For now most navigation works as intended and have only run into slight issues when it comes to add CRUD functionality into the mix with the cards and such. Most of the navigation sits in the toolbar and can be clicked through without issue. A lot of fine tuning and a whole view replacement was needed as some stuff generated where I didn't want it to and other small issues that when auto generated did not match the names of my current views so those had to be fixed as well. After I manage to get CRUD functionality working, which is the main focus for now, I will start to get into filling out the website with more flavor and look and also work on storing an image and then displaying it with the stats for the card either nearby or laying on top of the image in a preset or customizable image. 
 
 ## Week 6 (May 6th - May 12th)
 - Davis Christianson
