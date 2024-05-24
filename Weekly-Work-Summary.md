@@ -50,7 +50,7 @@
 ## Week 7 (May 13th - May 19th)
 - Davis Christianson
   - Thursday, May 23rd 2024
-    - 6:12pm - pm
+    - 6:12pm - 7:10pm
 
 ## Week 8 (May 20th - May 26th)
 - Davis Christianson
