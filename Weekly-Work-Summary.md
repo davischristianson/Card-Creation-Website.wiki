@@ -54,6 +54,7 @@
     - 6:12pm - 7:10pm
   - Friday, May 24th 2024
     - 5:16pm - 8:20pm
+  - I did spent another part of around 1-2 hours trying to get the user id received by the methods and I eventually figured out a way that included searching up the Account object with the associated email in two specific methods which were the CreateAccount and LoginAccount that would then use the email from the loginViewModel created during the login process. I was then able to grab the UserId as an integer and send it in the private method LogUserIn which set the Email and Id values. These then were obtained using a HttpContext.Session.GetInt32 to obtain the session id which would be the correct AccountId associated with the same Account object the email was associated with. Since the AccountId was now obtained the DeleteAccount and UpdateAccount pages loaded with their previous code still in place since it wasn't getting a null value for the input int id in their methods. Afterwards it was just about cleaning up the code and testing everything before I merged the completed code into main. Afterwards I merged the completed code into the branch I had that was focused on CRUD functionality for the Card class.
 
 ## Week 8 (May 20th - May 26th)
 - Davis Christianson
