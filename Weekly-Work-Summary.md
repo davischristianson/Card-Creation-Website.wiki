@@ -46,6 +46,7 @@
 - Davis Christianson
   - Thursday, May 23rd 2024
     - 2:00pm - 6:10pm
+  - Spent time working on navigation between the websites and then set up a one to many relationship in the database between the Account class and the Card class. Then I spent around 3 hours working on an error that appeared in the Account controller that didn't allow me to pass in an account from the database into the controller methods to allow me to use CRUD functionality and such on the account currently logged in. It was really difficult and frustrating to deal with as I spent a lot of time debugging and testing out ways to get it to work but I didn't have any success. This ended up adding some more time then I initially intended so part of it breached over into Week 7 but I did get some help from my teacher so I hope to implement those tips I got into a working solution.
 
 ## Week 7 (May 13th - May 19th)
 - Davis Christianson
