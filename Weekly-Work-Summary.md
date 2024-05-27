@@ -59,7 +59,8 @@
 ## Week 8 (May 20th - May 26th)
 - Davis Christianson
   - Sunday May 26th, 2024
-    - 
+    - 2:00pm - 4:45pm
+    - 10:15pm - 11:30pm
 
 ## Week 9 (May 27th - June 3rd)
 - Davis Christianson
