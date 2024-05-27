@@ -61,6 +61,7 @@
   - Sunday May 26th, 2024
     - 2:00pm - 4:45pm
     - 10:15pm - 11:30pm
+  - This week was kind of disappointing for me since I really struggled to get this Card Class working with full CRUD functionality and it has been tough trying to find solutions to the issues I have been dealing with. Part of it was getting the one to many relationship which is causing me a decent amount of issues but it definitely is something I need to have for the type of website I have. Basically it makes it hard for the Model.State to validate my model since the form submitted info is the only that counts towards it even if I supplement other info such as the Account object for the linking of the card to that specific object. Which I spent a decent time on figuring out how to get around that by trying out various Model methods and eventually figured it out. Of course I ran into another issue where the database which is auto generated makes an additional foreign key column when I don't have that property and still does it even after I direct it to the property I want to be a foreign key so I'll have to keep troubleshooting and see if I can get it to work.
 
 ## Week 9 (May 27th - June 3rd)
 - Davis Christianson
