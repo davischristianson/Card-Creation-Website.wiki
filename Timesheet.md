@@ -6,7 +6,7 @@ Davis Christianson
     - This week I spent a lot of time researching and experimenting with different API's to use and I wasn't sure what kind of API or if the way an API is integrated would count towards the rubric requirement of an API integration. However I did find some to possibly use in the future so I have some options available and currently I am working towards integrating SendGrid as a Web API for my website. It was giving issues at first so I decided to come back to it later but then I found some videos on using the SendGrid API so currently I am working on those right now. I will see if there is any testing or issues I need to buffer out but I'll see come this last video I am following along with. 
 
 - Week 3
-    - 
+    - This week was spent finishing up the SendGrid API and thankfully it was working as intended. The next hard part comes along where I realized I needed to add some sort of ASP.NET Identity or something similar to function as a way to properly use the SendGrid API. Doesn't really make sense to only send an email based upon loading the website rather than for changing a password or account verification. I also started working on other issues as way to take a break from the SendGrid API, which was fixing some issues such as documentation and fixing unintended feature with accounts and their respective cards. Made it so only the cards associated/created by the account get shown in the index list after logged in rather than all of them. Something I started working on was Azure Blob Storage and that is taking quite a bit of time with researching and getting all the necessary resources for.
 
 - Week 4
     - 
