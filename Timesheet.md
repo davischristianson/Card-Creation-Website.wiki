@@ -9,7 +9,7 @@ Davis Christianson
     - This week was spent finishing up the SendGrid API and thankfully it was working as intended. The next hard part comes along where I realized I needed to add some sort of ASP.NET Identity or something similar to function as a way to properly use the SendGrid API. Doesn't really make sense to only send an email based upon loading the website rather than for changing a password or account verification. I also started working on other issues as way to take a break from the SendGrid API, which was fixing some issues such as documentation and fixing unintended feature with accounts and their respective cards. Made it so only the cards associated/created by the account get shown in the index list after logged in rather than all of them. Something I started working on was Azure Blob Storage and that is taking quite a bit of time with researching and getting all the necessary resources for.
 
 - Week 4
-    - 
+    - Most of this time was spent troubleshooting and trying to figure out how to implement blob storage. While implementing blob storage hasn't been a problem yet the task of trying to get the URL from the form in the Create Card cshtml page has been a nightmare. It can't transfer over due to the property CardImage being a string value only, but it wouldn't necessarily be an issue if I was just able to get the image itself. Because I'm pretty sure once I get the image that was uploaded I can then send it over to azure blob storage, obtain an image url and then replace CardImage string value with the image url itself and then I always have the image related to the card. 
 
 - Week 5
     - 
